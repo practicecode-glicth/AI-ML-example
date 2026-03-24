@@ -1,0 +1,5 @@
+streamlit
+scikit-learn
+pandas
+
+# Tells server which libraries to install
